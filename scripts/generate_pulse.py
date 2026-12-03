@@ -15,7 +15,7 @@ def render_pulse_svg(
     followers: int,
     top_languages: list[tuple[str, int]],
     updated_utc: str,
-    oss_prs: int = 8,
+    oss_prs: int = 10,
 ) -> str:
     """Render a self-contained SVG telemetry card for the GitHub profile README."""
     lang_text = ", ".join(f"{lang} ({cnt})" for lang, cnt in top_languages[:4]) or "Python, JavaScript"
@@ -54,7 +54,7 @@ def fetch_github_pulse(username: str = "Gaurav06Poddar") -> dict[str, object]:
             lang_counts[lang] = lang_counts.get(lang, 0) + 1
 
     sorted_langs = sorted(lang_counts.items(), key=lambda kv: (-kv[1], kv[0]))
-    oss_prs = 8
+    oss_prs = 10
     try:
         req_prs = urllib.request.Request(
             f"https://api.github.com/search/issues?q=author:{username}+type:pr+-user:{username}",

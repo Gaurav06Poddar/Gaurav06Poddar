@@ -41,10 +41,12 @@
 | **Stanford ScalingIntelligence / KernelBench** | GPU Kernel Eval | Tokenize-based static kernel checker + CUDA/cuBLAS/cuDNN/HIP stream & lazy-tensor guards wired into eval pipelines | [`KernelBench#187`](https://github.com/ScalingIntelligence/KernelBench/pull/187) |
 | **NousResearch / Hermes Agent** | Agentic Memory | Synchronize `MemoryManager` tool routing after provider `initialize()` for config-gated memory tools | [`hermes-agent#163079`](https://github.com/NousResearch/hermes-agent/pull/163079) |
 | **CrewAI** | Multi-Agent Tools | Preserve explicit empty `{}` option dicts in `ExaSearchTool` instead of dropping falsy configs | [`crewAI#10184`](https://github.com/crewAIInc/crewAI/pull/10184) |
+| **CrewAI** | Concurrent Flows | Synchronize `Flow.flow_definition()` caching with double-checked `RLock` for parallel agent setup | [`crewAI#10188`](https://github.com/crewAIInc/crewAI/pull/10188) |
 | **Confident AI / DeepEval** | LLM Red-Teaming | Centralize `BaseVulnerability.is_vulnerable()` across 40 subclasses so mixed failures & `trace_findings` are never masked | [`deepeval#3857`](https://github.com/confident-ai/deepeval/pull/3857) |
 | **Oumi** | Distributed Training | Enforce `weights_only=True` safe checkpoint loading across FSDP & Megatron model mergers | [`oumi#2781`](https://github.com/oumi-ai/oumi/pull/2781) |
 | **EleutherAI / lm-evaluation-harness** | LLM Benchmarks | Fix `french_bench` Unicode normalization, apostrophe/elision handling & Rouge tokenization | [`lm-evaluation-harness#4707`](https://github.com/EleutherAI/lm-evaluation-harness/pull/4707) |
 | **EvalPlus** | Code Gen Evals | Preserve generator helper functions (`yield`) during AST sanitization in `evalplus.sanitize` | [`evalplus#340`](https://github.com/evalplus/evalplus/pull/340) |
+| **EvalPlus** | Eval Sandboxing | Harden `unsafe_execute` against custom `__eq__` bypasses and `sys._getframe` `expected` leaks | [`evalplus#341`](https://github.com/evalplus/evalplus/pull/341) |
 | **Crawl4AI** | Agent Web Infra | Make expired browser session cleanup async-awaited with atomic session removal | [`crawl4ai#2671`](https://github.com/unclecode/crawl4ai/pull/2671) |
 
 ---
