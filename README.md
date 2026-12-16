@@ -6,31 +6,48 @@
 
 <p align="center">
   <a href="https://gaurav06poddar.github.io"><strong>🌐 Interactive 3D Site</strong></a> •
-  <a href="https://gaurav06poddar.github.io/latent-lens/"><strong>🔬 LatentLens Live</strong></a> •
-  <a href="https://gaurav06poddar.github.io/swarm-arena/"><strong>🕸️ SwarmArena Live</strong></a> •
-  <a href="https://www.linkedin.com/in/gauravpoddar-gp13/"><strong>LinkedIn</strong></a> •
-  <a href="mailto:gauravpoddar80@gmail.com"><strong>Email</strong></a>
+  <a href="https://gaurav06poddar.github.io/latent-lens/"><strong>🔬 LatentLens</strong></a> •
+  <a href="https://gaurav06poddar.github.io/swarm-arena/"><strong>🕸️ SwarmArena</strong></a> •
+  <a href="https://gaurav06poddar.github.io/kernel-scope/"><strong>⚡ KernelScope</strong></a> •
+  <a href="https://gaurav06poddar.github.io/eval-forge/"><strong>📐 EvalForge</strong></a> •
+  <a href="https://www.linkedin.com/in/gauravpoddar-gp13/"><strong>LinkedIn</strong></a>
 </p>
 
 ---
 
-### Interactive AI Visualizers (Live Animated Previews)
+### Interactive AI & ML Visualizers (Live Animated Previews)
 
 <table>
   <tr>
     <td width="50%" align="center">
       <a href="https://gaurav06poddar.github.io/latent-lens/">
-        <img src="./assets/attention-flow.svg" alt="LatentLens Transformer Attention and MoE Visualizer" width="100%" />
+        <img src="./assets/attention-flow.svg" alt="LatentLens Multi-Head Attention, KV-Cache and MoE Visualizer" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/Gaurav06Poddar/latent-lens">LatentLens</a></strong> • Causal Attention, KV-Cache &amp; Top-2 MoE Router (<a href="https://gaurav06poddar.github.io/latent-lens/">Live Canvas Demo</a>)
+      <strong><a href="https://github.com/Gaurav06Poddar/latent-lens">LatentLens</a></strong> • Multi-Head Attention, Paged KV &amp; MoE (<a href="https://gaurav06poddar.github.io/latent-lens/">Live Demo</a>)
     </td>
     <td width="50%" align="center">
       <a href="https://gaurav06poddar.github.io/swarm-arena/">
         <img src="./assets/swarm-arena-live.svg" alt="SwarmArena Multi-Agent Verification Mesh" width="100%" />
       </a>
       <br />
-      <strong><a href="https://github.com/Gaurav06Poddar/swarm-arena">SwarmArena</a></strong> • Adversarial Multi-Agent Verification Mesh (<a href="https://gaurav06poddar.github.io/swarm-arena/">Live Arena Demo</a>)
+      <strong><a href="https://github.com/Gaurav06Poddar/swarm-arena">SwarmArena</a></strong> • Adversarial Multi-Agent Mesh (<a href="https://gaurav06poddar.github.io/swarm-arena/">Live Demo</a>)
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://gaurav06poddar.github.io/kernel-scope/">
+        <img src="./assets/roofline-telemetry.svg" alt="KernelScope GPU Roofline and Tile Profiler" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/Gaurav06Poddar/kernel-scope">KernelScope</a></strong> • GPU Roofline &amp; Tensor-Core Tile Profiler (<a href="https://gaurav06poddar.github.io/kernel-scope/">Live Demo</a>)
+    </td>
+    <td width="50%" align="center">
+      <a href="https://gaurav06poddar.github.io/eval-forge/">
+        <img src="./assets/calibration-curve.svg" alt="EvalForge LLM Calibration and Temperature Scaling" width="100%" />
+      </a>
+      <br />
+      <strong><a href="https://github.com/Gaurav06Poddar/eval-forge">EvalForge</a></strong> • LLM Calibration &amp; Temperature Scaling (<a href="https://gaurav06poddar.github.io/eval-forge/">Live Demo</a>)
     </td>
   </tr>
 </table>
@@ -56,7 +73,7 @@
 
 ---
 
-### AI Systems & Engineering Architecture
+### AI Systems &amp; Engineering Architecture
 
 <div align="center">
   <img src="./assets/ai-architecture-orbit.svg" alt="AI Engineering Architecture Pillars" width="100%" />
@@ -64,8 +81,10 @@
 
 | System | Domain | Core Engineering | Repository |
 | :--- | :--- | :--- | :--- |
-| **LatentLens** | Interpretability &amp; Viz | Causal scaled dot-product attention, KV occupancy, Top-2 MoE routing, animated SVG &amp; Canvas explorer | [`Gaurav06Poddar/latent-lens`](https://github.com/Gaurav06Poddar/latent-lens) |
-| **SwarmArena** | Multi-Agent Verification | Planner/Scout/Coder/Critic/Verifier topology, adversarial catch tracking, animated SVG &amp; Canvas sim | [`Gaurav06Poddar/swarm-arena`](https://github.com/Gaurav06Poddar/swarm-arena) |
+| **LatentLens** | Interpretability &amp; Viz | Multi-head attention, paged KV-cache blocks, Top-2 MoE routing, live prompt Canvas explorer | [`Gaurav06Poddar/latent-lens`](https://github.com/Gaurav06Poddar/latent-lens) |
+| **SwarmArena** | Multi-Agent Verification | Multi-scenario Planner/Scout/Coder/Critic/Verifier topology, token budgets, interactive sim | [`Gaurav06Poddar/swarm-arena`](https://github.com/Gaurav06Poddar/swarm-arena) |
+| **KernelScope** | GPU Kernel Profiling | Roofline modeling (`H100`/`B200`/`A100`/`4090`), 3-stage SMEM occupancy, CTA tile sweep | [`Gaurav06Poddar/kernel-scope`](https://github.com/Gaurav06Poddar/kernel-scope) |
+| **EvalForge** | LLM Calibration &amp; Eval | ECE, MCE, Brier, NLL, AUROC, and NLL-optimal Temperature Scaling (`T*`) | [`Gaurav06Poddar/eval-forge`](https://github.com/Gaurav06Poddar/eval-forge) |
 | **NexusRAG** | Hybrid Agentic RAG | BM25+ &amp; dense RRF fusion, MMR reranking, multi-hop decomposition, citation verification | [`Gaurav06Poddar/nexus-rag`](https://github.com/Gaurav06Poddar/nexus-rag) |
 | **FlowForge Agents** | Multi-Agent DAGs | Kahn topological waves, `@tool` JSON Schema validation, SQLite HITL pause/resume checkpoints | [`Gaurav06Poddar/flowforge-agents`](https://github.com/Gaurav06Poddar/flowforge-agents) |
 | **SynthStream Studio** | Multimodal Generation | Timed storyboards, `1280x720` SVG motion frames, AST-verified code cards, critic gates | [`Gaurav06Poddar/synthstream-studio`](https://github.com/Gaurav06Poddar/synthstream-studio) |

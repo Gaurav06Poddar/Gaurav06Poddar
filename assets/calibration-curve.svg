@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-label="EvalForge LLM Calibration and Temperature Scaling">
+  <defs>
+    <linearGradient id="ebg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="100%" stop-color="#0b1222"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="400" rx="14" fill="url(#ebg)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#f8fafc" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="16" font-weight="700">EvalForge • LLM Calibration &amp; Temperature Scaling (T*=1.74)</text>
+  <text x="26" y="53" fill="#94a3b8" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="11">Raw ECE=0.099 -&gt; Calibrated ECE=0.037 • NLL=0.604 • AUROC=0.698</text>
+  <line x1="76" y1="76" x2="76" y2="348" stroke="#334155" stroke-width="1.2"/>
+  <line x1="76" y1="348" x2="872" y2="348" stroke="#334155" stroke-width="1.2"/>
+  <line x1="76.0" y1="348.0" x2="872.0" y2="76.0" stroke="#475569" stroke-dasharray="6 5" stroke-width="1.4"/>
+  <polyline points="265.3,212.0 320.9,246.0 423.4,212.0 526.5,231.4 622.8,178.0 727.0,159.7 814.4,121.3" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-opacity="0.75" stroke-dasharray="4 3"/>
+  <polyline points="356.4,239.2 425.1,222.5 524.0,212.0 623.5,148.5 722.4,133.3" fill="none" stroke="#10b981" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="356.4" cy="239.2" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="4.2;6.2;4.2" dur="2.2s" repeatCount="indefinite"/></circle><circle cx="425.1" cy="222.5" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="4.2;6.2;4.2" dur="2.4s" repeatCount="indefinite"/></circle><circle cx="524.0" cy="212.0" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="4.2;6.2;4.2" dur="2.6s" repeatCount="indefinite"/></circle><circle cx="623.5" cy="148.5" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="4.2;6.2;4.2" dur="2.8s" repeatCount="indefinite"/></circle><circle cx="722.4" cy="133.3" r="4.8" fill="#10b981" stroke="#ffffff" stroke-width="1.2"><animate attributeName="r" values="4.2;6.2;4.2" dur="3.0s" repeatCount="indefinite"/></circle>
+  <text x="474.0" y="384" text-anchor="middle" fill="#64748b" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="10">Dashed diagonal: ideal calibration (y=x)  |  Amber: raw T=1.0  |  Green: temperature-scaled T*</text>
+</svg>
